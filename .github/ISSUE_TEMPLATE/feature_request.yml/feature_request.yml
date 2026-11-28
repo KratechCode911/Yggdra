@@ -1,0 +1,16 @@
+name: Sugerencia de mejora
+about: Propón una mejora para Yggdra
+labels: enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué problema resolvería?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe la propuesta
+    validations:
+      required: true
