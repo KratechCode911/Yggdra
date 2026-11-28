@@ -1,0 +1,33 @@
+name: Reporte de error
+about: Informa un problema reproducible
+labels: bug
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Yggdra
+      placeholder: 1.0.0-rc.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versión de Windows
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado y resultado obtenido
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Registros relevantes (elimina antes datos privados)
